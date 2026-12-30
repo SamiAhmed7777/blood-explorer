@@ -1,0 +1,24 @@
+test_ambiguous (test_discovery.DiscoveryTests.test_ambiguous) ... ok
+test_bad_genesis (test_discovery.DiscoveryTests.test_bad_genesis) ... ok
+test_genesis_only_insufficient (test_discovery.DiscoveryTests.test_genesis_only_insufficient) ... ok
+test_recognize_btc_ltc_without_coin_input (test_discovery.DiscoveryTests.test_recognize_btc_ltc_without_coin_input) ... ok
+test_shared_genesis_network (test_discovery.DiscoveryTests.test_shared_genesis_network) ... ok
+test_unknown_compatible (test_discovery.DiscoveryTests.test_unknown_compatible) ... ok
+test_unsupported_protocol (test_discovery.DiscoveryTests.test_unsupported_protocol) ... ok
+test_above_tip (test_reference.ContractTests.test_above_tip) ... ok
+test_absent (test_reference.ContractTests.test_absent) ... ok
+test_bad_keys (test_reference.ContractTests.test_bad_keys) ... ok
+test_block_hash (test_reference.ContractTests.test_block_hash) ... ok
+test_block_height (test_reference.ContractTests.test_block_height) ... ok
+test_reorg_same_height (test_reference.ContractTests.test_reorg_same_height) ... ok
+test_same_genesis_wrong_coin (test_reference.ContractTests.test_same_genesis_wrong_coin) ... ok
+test_same_genesis_wrong_network (test_reference.ContractTests.test_same_genesis_wrong_network) ... ok
+test_unavailable (test_reference.ContractTests.test_unavailable) ... ok
+test_unsupported (test_reference.ContractTests.test_unsupported) ... ok
+test_wrong_hash (test_reference.ContractTests.test_wrong_hash) ... ok
+test_wrong_height (test_reference.ContractTests.test_wrong_height) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.001s
+
+OK
