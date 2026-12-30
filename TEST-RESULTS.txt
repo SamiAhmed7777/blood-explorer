@@ -19,6 +19,6 @@ test_wrong_hash (test_reference.ContractTests.test_wrong_hash) ... ok
 test_wrong_height (test_reference.ContractTests.test_wrong_height) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.001s
+Ran 19 tests in 0.002s
 
 OK

@@ -110,3 +110,10 @@ This is a separate Git repository. Its Python reference depends on the sibling b
 - [blood-crypto-sdk](https://github.com/SamiAhmed7777/blood-crypto-sdk)
 - [blood-wallet](https://github.com/SamiAhmed7777/blood-wallet)
 - [blood-evm](https://github.com/SamiAhmed7777/blood-evm)
+
+## Multi-protocol discovery
+The SDK now includes bounded loopback-only automatic RPC probes covering UTXO,
+EVM and Solana. Candidate metadata for BTC, LTC, DOGE, ETH, SOL and MAZA
+does not imply a complete block or transaction browser. This explorer's existing
+UTXO block query is not applicable to Solana slots or EVM transaction objects:
+protocol-specific views are required. MAZA precedes TRI.
